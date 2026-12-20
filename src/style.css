@@ -1,0 +1,197 @@
+/* ==============================
+   Global Styles
+============================== */
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #17243b;
+  background: #f3f6fb;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+/* ==============================
+   Main Layout
+============================== */
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 18px;
+}
+
+.calculator {
+  width: min(850px, 100%);
+  background: #ffffff;
+  border: 1px solid #e4eaf3;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 18px 55px rgba(24, 48, 85, 0.09);
+}
+
+/* ==============================
+   Header Section
+============================== */
+
+.intro {
+  padding: 34px 38px 30px;
+  color: #ffffff;
+  background: linear-gradient(125deg, #174b91, #2866b3);
+}
+
+.eyebrow {
+  color: #9ce3c2;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+h1 {
+  margin: 10px 0 8px;
+  font-size: clamp(27px, 5vw, 38px);
+  letter-spacing: -1px;
+}
+
+.intro p {
+  margin: 0;
+  color: #dce9fb;
+  line-height: 1.6;
+}
+
+/* ==============================
+   Calculator Content
+============================== */
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 34px 38px 24px;
+}
+
+.fields {
+  display: grid;
+  gap: 19px;
+}
+
+/* ==============================
+   Input Fields
+============================== */
+
+label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cfd8e6;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #17243b;
+  font: inherit;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border-color: #2866b3;
+  box-shadow: 0 0 0 3px rgba(40, 102, 179, 0.12);
+}
+
+.error {
+  color: #c0392b;
+  font-weight: 500;
+}
+
+/* ==============================
+   EMI Results Section
+============================== */
+
+.results {
+  align-self: stretch;
+  padding: 25px;
+  border: 1px solid #e0e9f5;
+  border-radius: 16px;
+  background: #f0f5fc;
+}
+
+.result-label {
+  color: #536985;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.emi {
+  margin: 9px 0 24px;
+  color: #174b91;
+  font-size: clamp(29px, 5vw, 39px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  overflow-wrap: anywhere;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid #dbe5f1;
+  color: #52627a;
+  font-size: 14px;
+}
+
+.result-row strong {
+  color: #17243b;
+  text-align: right;
+}
+
+.hint,
+.note {
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ==============================
+   Footer Note
+============================== */
+
+.note {
+  margin: 0;
+  padding: 0 38px 26px;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+
+@media (max-width: 650px) {
+  .intro {
+    padding: 28px 24px;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 26px 24px 20px;
+  }
+
+  .note {
+    padding: 0 24px 24px;
+  }
+}
